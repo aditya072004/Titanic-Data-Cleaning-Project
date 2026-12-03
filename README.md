@@ -46,7 +46,7 @@ Important Statistics
 
 Charts Created
 
-1. Survival Overview – Survivors vs Deaths
+1. Survival Overview
 2. Survival by Gender
 3. Survival by Passenger Class
 4. Passengers by Embarkation Port
